@@ -1,0 +1,31 @@
+# 编译产物
+*.exe
+*.o
+*.obj
+*.a
+*.lib
+
+# 临时测试数据
+*.yuv
+*.avs
+*.avs2
+*.txt
+*.ps1
+*.log
+*.md
+!_avs_std.txt
+!CMakeLists.txt
+
+# 构建目录
+build/
+build-*/
+
+# 测试输出目录
+matrix/
+
+# IDE 临时文件
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
