@@ -13,6 +13,7 @@
 *.ps1
 *.log
 *.md
+!README.md
 !_avs_std.txt
 !CMakeLists.txt
 
@@ -22,6 +23,7 @@ build-*/
 
 # 测试输出目录
 matrix/
+_bench/
 
 # IDE 临时文件
 *.swp
