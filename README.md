@@ -296,6 +296,7 @@ xavsplus/
 │   └── encoder/              # 编码决策/宏块/码控/2-pass/lookahead/WPP/帧级并行/环路滤波
 ├── tools/                    # gen_test_yuv / psnr_yuv / check_test
 ├── CMakeLists.txt
+├── LICENSE                   # GNU GPL v2.0（与 x264 同许可证）
 └── _avs_std.txt              # GB/T 20090.16-2016 标准文本（开发参考）
 ```
 
@@ -311,6 +312,16 @@ xavsplus/
 - 加权预测（`--weight-pred`）：接口与码流语法已就绪，纯 C 分支的 fade 检测为桩实现，暂不生效。
 - 位深仅 8 bit；4:2:2 为参数预留（CLI 输入路径当前为 4:2:0）。
 - 多参考帧上限 2（AVS+ 标准上限）。
+
+---
+
+## 许可证
+
+本项目采用 **GNU General Public License v2.0 或更高版本**（GPL-2.0-or-later），完整条款见 [LICENSE](LICENSE)。
+
+架构、公开 API 与 preset 体系参照 [x264](https://www.videolan.org/developers/x264.html) 设计，x264 同样以
+GPL-2.0-or-later 发布。注意：AVS+ 为国家标准（GB/T 20090.16-2016），标准涉及的专利许可需自行向
+相应权利人获取，与本项目许可证无关。
 
 ---
 
